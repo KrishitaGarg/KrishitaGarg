@@ -6,9 +6,9 @@
 ---
 
 ### 👩‍💻 About Me
-- 🎓 Pre-final year B.Tech student at Netaji Subhas University of Technology (NSUT)
+- 🎓 Final year B.Tech student at Netaji Subhas University of Technology (NSUT)
 - 😄 Pronouns: She/Her  
-- 👀 I’m interested in building cool stuff with Python, web development, and making the internet a slightly less annoying place.
+- 👀 I’m interested in building cool stuff with Python, full-stack development, and making the internet a slightly less annoying place.
 - 🌱 Currently diving into backend development — exploring Django, Flask, and the magic of databases.
 - 💞️ Open to collaborating on open-source projects or anything with a creative twist.
 

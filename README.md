@@ -6,11 +6,14 @@
 ---
 
 ### 👩‍💻 About Me
-- 🎓 Final year B.Tech student at Netaji Subhas University of Technology (NSUT)
-- 😄 Pronouns: She/Her  
-- 👀 I’m interested in building cool stuff with Python, full-stack development, and making the internet a slightly less annoying place.
-- 🌱 Currently diving into backend development — exploring Django, Flask, and the magic of databases.
-- 💞️ Open to collaborating on open-source projects or anything with a creative twist.
+
+- 🎓 Final-year B.Tech student in Electronics and Communication Engineering (AI & ML) at Netaji Subhas University of Technology (NSUT).
+- 😄 Pronouns: She/Her
+- 👀 Interested in software development, data analytics, and building technology-driven solutions that solve real-world problems.
+- 🌱 Currently exploring full-stack development, databases, data visualization, and business intelligence.
+- 💡 Enjoy working with Python, SQL, React, and Power BI, turning ideas and data into meaningful applications and insights.
+- 💞️ Open to collaborating on innovative projects, open-source initiatives, and opportunities across software engineering and data analytics.
+
 
 ---
 
